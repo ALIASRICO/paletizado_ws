@@ -1,0 +1,16 @@
+# ROS
+build/
+install/
+log/
+
+# Python
+*.pyc
+__pycache__/
+
+# IDEs
+.vscode/
+.idea/
+
+# Other
+*.swp
+*~
